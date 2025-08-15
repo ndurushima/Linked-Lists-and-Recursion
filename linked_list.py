@@ -42,6 +42,11 @@ class LinkedList:
         def reverse_nodes(prev, current):
             if current is None:
                 return prev
+            next_node = current.next
+            current.next = prev
+            return reverse_nodes(current, next_node)
+        
+        self.head = reverse_nodes(None, self.head)
         
         """
         TODO:

@@ -1,9 +1,5 @@
 
 class Node:
-    """
-    A Node class to store integer data and a reference to the next node.
-    """
-
     def __init__(self, data):
         self.data = data
         self.next = None

@@ -36,17 +36,13 @@ class LinkedList:
             return node.data + sum_nodes(node.next)
         
         return sum_nodes(self.head)
-        """
-        TODO:
-        - Use recursion to sum all node data in the list.
-        - Consider a helper function that:
-          1. Checks if the current node is None, and returns 0 if so.
-          2. Otherwise, returns node.data + recursive call on node.next.
-        - Return the total sum.
-        """
-        pass
+       
 
     def recursive_reverse(self):
+        def reverse_nodes(prev, current):
+            if current is None:
+                return prev
+        
         """
         TODO:
         - Reverse the list in-place using recursion.

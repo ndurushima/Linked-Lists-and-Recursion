@@ -1,5 +1,19 @@
 from linked_list import LinkedList
 
+
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+
+class LinkedList:
+    def __init__(self):
+        self.head = None
+    
+    
+
+
+
 if __name__ == "__main__":
     """
     Use this file to create a LinkedList instance and perform operations 

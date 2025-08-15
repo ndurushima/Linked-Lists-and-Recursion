@@ -48,27 +48,17 @@ class LinkedList:
         
         self.head = reverse_nodes(None, self.head)
         
-        """
-        TODO:
-        - Reverse the list in-place using recursion.
-        - Possible approach:
-          1. Use a helper function that accepts 'prev' and 'current'.
-          2. Base case: if current is None, return 'prev' (new head).
-          3. Otherwise, swap pointers and recurse.
-        - Update 'head' to the returned new head.
-        """
-        pass
 
     def recursive_search(self, target):
-        """
-        TODO:
-        - Return True if 'target' is found, otherwise False, using recursion.
-        - Consider a helper function that:
-          1. Returns False if the current node is None.
-          2. Returns True if current node's data == target.
-          3. Otherwise, recurse on the next node.
-        """
-        pass
+        def search_nodes(current):
+            if current is None:
+                return False
+            if current.data == target:
+                return True
+            return search_nodes(current.next)
+        
+        return search_nodes(self.head)
+
 
     def display(self):
         current = self.head
